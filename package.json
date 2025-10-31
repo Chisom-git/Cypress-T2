@@ -10,7 +10,8 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "cypress": "^15.5.0"
+    "cypress": "^15.5.0",
+    "cypress-fill-command": "^1.0.2"
   },
   "dependencies": {
     "cypress-file-upload": "^5.0.8"
